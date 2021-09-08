@@ -1,0 +1,1 @@
+Assuming you've packaged the code, take the completed jar file out of ``/target`` and upload to your servers ``/plugins`` folder.
