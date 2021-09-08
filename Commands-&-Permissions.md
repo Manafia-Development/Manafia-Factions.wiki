@@ -1,7 +1,7 @@
 A list of commands can be found [here](https://github.com/Manafia-Development/Manafia-Factions/blob/main/src/main/java/com/massivecraft/factions/cmd/Aliases.java)
 
 
-A list of permissions can be found [here](https://github.com/Manafia-Development/Manafia-Factions/blob/main/src/main/java/com/massivecraft/factions/struct/Permission.java). It's just ``factions.permission``
+A list of permissions can be found [here](https://github.com/Manafia-Development/Manafia-Factions/blob/main/src/main/java/com/massivecraft/factions/struct/Permission.java). It's just ``factions.permissionname``
 
 
 
